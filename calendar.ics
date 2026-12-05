@@ -5,7 +5,7 @@ X-WR-CALNAME:מרחב בריא – אירועים
 X-WR-TIMEZONE:Asia/Jerusalem
 BEGIN:VEVENT
 UID:ae508f1ae24890ab99ac1437366bbfe6@merhav-bari
-DTSTAMP:20261202T063740Z
+DTSTAMP:20261205T183910Z
 DTSTART:20261116T201500
 DTEND:20261116T220000
 SUMMARY:לנה ליילה\; מאיה לב-קורן (מנטורית) — אור-גזמית — תוכנית אונליין בלייב
@@ -15,7 +15,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%90%D7%95%D7%A8-%D7%92%D7%96%D
 END:VEVENT
 BEGIN:VEVENT
 UID:bb5d15f66ad35013e15669cb31f48039@merhav-bari
-DTSTAMP:20261202T063740Z
+DTSTAMP:20261205T183910Z
 DTSTART:20261125T100000
 DTEND:20261125T120000
 SUMMARY:סער וסשה — קורס מנחים DeepContact — הכשרת מנחי קבוצות
@@ -24,28 +24,8 @@ LOCATION:אונליין\; מפגשים מעשיים ביער המאכל ובסט
 URL:https://mim21.github.io/merhav-bari/#event-%D7%A7%D7%95%D7%A8%D7%A1-%D7%9E%D7%A0%D7%97%D7%99%D7%9D-DeepContact-%D7%94%D7%9B%D7%A9%D7%A8%D7%AA-%D7%9E%D7%A0%D7%97%D7%99-%D7%A7%D7%91%D7%95%D7%A6%D7%95%D7%AA-20261125-1000
 END:VEVENT
 BEGIN:VEVENT
-UID:e15ca0aa36442e38c35b516609e56c69@merhav-bari
-DTSTAMP:20261202T063740Z
-DTSTART:20261202T203000
-DTEND:20261203T010000
-SUMMARY:יצחק — Slow The Fuck Down! — מקדש נאו-טנטרה
-DESCRIPTION:בהנחיית יצחק\nסדנה תהליכית ברוח הנאו-טנטרה בקבוצה קטנה ואינטימית\, עם חיבור לחושים\, חקירת מגע ומקדש אהבה טנטרי כאפשרות בלבד. ההשתתפות לזוגות באיזון מגדרי\; נשים יחידות יכולות לפנות למנחה. המרחב ללא אלכוהול\, סמים או משני תודעה.\nhttps://mim21.github.io/merhav-bari/#event-Slow-The-Fuck-Down-מקדש-נאו-טנטרה-20261202-2030
-LOCATION:סטודיו סמוך להדסה עין כרם · ירושלים
-URL:https://mim21.github.io/merhav-bari/#event-Slow-The-Fuck-Down-%D7%9E%D7%A7%D7%93%D7%A9-%D7%A0%D7%90%D7%95-%D7%98%D7%A0%D7%98%D7%A8%D7%94-20261202-2030
-END:VEVENT
-BEGIN:VEVENT
-UID:ac4f2de3dd7f82289b146235ce080f75@merhav-bari
-DTSTAMP:20261202T063740Z
-DTSTART:20261203T203000
-DTEND:20261204T000000
-SUMMARY:אבישג מאיה זלוף — מסיבת כירבולים — תל אביב
-DESCRIPTION:בהנחיית אבישג מאיה זלוף\nמסיבת כרבולים מונחית לתרגול תקשורת\, גבולות ומגע אוהב ולא־מיני\, המתאימה גם למשתתפים חדשים וגם למנוסים.\nhttps://mim21.github.io/merhav-bari/#event-מסיבת-כירבולים-תל-אביב-20261203-2030
-LOCATION:תל אביב
-URL:https://mim21.github.io/merhav-bari/#event-%D7%9E%D7%A1%D7%99%D7%91%D7%AA-%D7%9B%D7%99%D7%A8%D7%91%D7%95%D7%9C%D7%99%D7%9D-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-20261203-2030
-END:VEVENT
-BEGIN:VEVENT
 UID:440f2528fb0bf6b7c62a85a9620683d3@merhav-bari
-DTSTAMP:20261202T063740Z
+DTSTAMP:20261205T183910Z
 DTSTART:20261204T160000
 DTEND:20261205T000000
 SUMMARY:מיכאל פינקל — ArTemple — מרחב אמנות וטקס
@@ -55,7 +35,7 @@ URL:https://mim21.github.io/merhav-bari/#event-ArTemple-%D7%9E%D7%A8%D7%97%D7%91
 END:VEVENT
 BEGIN:VEVENT
 UID:dbdab019df62837818ea767c34292ae8@merhav-bari
-DTSTAMP:20261202T063740Z
+DTSTAMP:20261205T183910Z
 DTSTART:20261209T190000
 DTEND:20261209T220000
 SUMMARY:קרין לגזיאל וטל חי-עם — מעבדת קונטקט — ערב מבוא
@@ -65,7 +45,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%9E%D7%A2%D7%91%D7%93%D7%AA-%D
 END:VEVENT
 BEGIN:VEVENT
 UID:e9f67018536f7ace5599722c072b89ec@merhav-bari
-DTSTAMP:20261202T063740Z
+DTSTAMP:20261205T183910Z
 DTSTART:20261210T193000
 DTEND:20261210T220000
 SUMMARY:רותם רם — מתנת המים — סדנת מגע אוהב לזוגות
@@ -75,7 +55,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%9E%D7%AA%D7%A0%D7%AA-%D7%94%D
 END:VEVENT
 BEGIN:VEVENT
 UID:7c390a0fd5de93336da135a8fb42c9eb@merhav-bari
-DTSTAMP:20261202T063740Z
+DTSTAMP:20261205T183910Z
 DTSTART:20261210T190000
 DTEND:20261210T220000
 SUMMARY:ג׳ניה מורייניס — חופש בחשכה — חיפה
@@ -85,7 +65,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%97%D7%95%D7%A4%D7%A9-%D7%91%D
 END:VEVENT
 BEGIN:VEVENT
 UID:e6a1a441f05299d46b1ccb64f298e289@merhav-bari
-DTSTAMP:20261202T063740Z
+DTSTAMP:20261205T183910Z
 DTSTART:20261211T100000
 DTEND:20261211T150000
 SUMMARY:גילי ברקן — בוקר לנשים — אהבה עצמית וחיבור פנימי
@@ -95,7 +75,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%91%D7%95%D7%A7%D7%A8-%D7%9C%D
 END:VEVENT
 BEGIN:VEVENT
 UID:2e739f522e4e18ad6941c2749be62968@merhav-bari
-DTSTAMP:20261202T063740Z
+DTSTAMP:20261205T183910Z
 DTSTART:20261214T190000
 DTEND:20261214T213000
 SUMMARY:רן בן דרור — קורס יסודות DeepContact — תל אביב (ימי שני)
@@ -105,7 +85,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%A7%D7%95%D7%A8%D7%A1-%D7%99%D
 END:VEVENT
 BEGIN:VEVENT
 UID:9af61f8270ef81a9db320db428d9424e@merhav-bari
-DTSTAMP:20261202T063740Z
+DTSTAMP:20261205T183910Z
 DTSTART:20261216T190000
 DTEND:20261216T220000
 SUMMARY:קרין לגזיאל וטל חי-עם — מעבדת קונטקט — סדרה קבועה
@@ -115,7 +95,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%9E%D7%A2%D7%91%D7%93%D7%AA-%D
 END:VEVENT
 BEGIN:VEVENT
 UID:b83b380c778c7a241a6f2fe41ba63650@merhav-bari
-DTSTAMP:20261202T063740Z
+DTSTAMP:20261205T183910Z
 DTSTART:20261217T190000
 DTEND:20261217T220000
 SUMMARY:ג׳ניה מורייניס — חופש בחשכה — רמת גן
@@ -125,7 +105,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%97%D7%95%D7%A4%D7%A9-%D7%91%D
 END:VEVENT
 BEGIN:VEVENT
 UID:c8f580ff30366686b17e09e19df62526@merhav-bari
-DTSTAMP:20261202T063740Z
+DTSTAMP:20261205T183910Z
 DTSTART:20261217T190000
 DTEND:20261217T233000
 SUMMARY:מאיה לב-קורן — המאהב המודע — סדנה לגברים
@@ -134,18 +114,18 @@ LOCATION:פרדס חנה
 URL:https://mim21.github.io/merhav-bari/#event-%D7%94%D7%9E%D7%90%D7%94%D7%91-%D7%94%D7%9E%D7%95%D7%93%D7%A2-%D7%A1%D7%93%D7%A0%D7%94-%D7%9C%D7%92%D7%91%D7%A8%D7%99%D7%9D-20261217-1900
 END:VEVENT
 BEGIN:VEVENT
-UID:d6a71ab403ec89622fcf0460cd82b636@merhav-bari
-DTSTAMP:20261202T063740Z
-DTSTART:20261217T210000
-DTEND:20261218T030000
+UID:a6a7059547e63b671280caea587cde4a@merhav-bari
+DTSTAMP:20261205T183910Z
+DTSTART:20261218T210000
+DTEND:20261219T030000
 SUMMARY:Wild Ginger — נר גדול היה פה — ערב Wax Play
-DESCRIPTION:בהנחיית Wild Ginger\nערב Wax Play הכולל סדנה אינטראקטיבית עם הדגמות והתנסות מעשית\, ולאחריה מסיבת פליי עם עמדות שעווה ומרחבי BDSM.\nhttps://mim21.github.io/merhav-bari/#event-נר-גדול-היה-פה-ערב-Wax-Play-20261217-2100
+DESCRIPTION:בהנחיית Wild Ginger\nערב Wax Play הכולל סדנה אינטראקטיבית עם הדגמות והתנסות מעשית\, ולאחריה מסיבת פליי עם עמדות שעווה ומרחבי BDSM.\nhttps://mim21.github.io/merhav-bari/#event-נר-גדול-היה-פה-ערב-Wax-Play-20261218-2100
 LOCATION:אזור המרכז\, עד חצי שעה מתל אביב
-URL:https://mim21.github.io/merhav-bari/#event-%D7%A0%D7%A8-%D7%92%D7%93%D7%95%D7%9C-%D7%94%D7%99%D7%94-%D7%A4%D7%94-%D7%A2%D7%A8%D7%91-Wax-Play-20261217-2100
+URL:https://mim21.github.io/merhav-bari/#event-%D7%A0%D7%A8-%D7%92%D7%93%D7%95%D7%9C-%D7%94%D7%99%D7%94-%D7%A4%D7%94-%D7%A2%D7%A8%D7%91-Wax-Play-20261218-2100
 END:VEVENT
 BEGIN:VEVENT
 UID:9e640bf7afa3bf7a69e6e4bf8559a5db@merhav-bari
-DTSTAMP:20261202T063740Z
+DTSTAMP:20261205T183910Z
 DTSTART:20261219T180000
 DTEND:20261220T000000
 SUMMARY:Wild Ginger — כירבוליית חנוכריסמס #2
@@ -155,7 +135,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%9B%D7%99%D7%A8%D7%91%D7%95%D7
 END:VEVENT
 BEGIN:VEVENT
 UID:6e997e32cc08692f55bdfea53f43364b@merhav-bari
-DTSTAMP:20261202T063740Z
+DTSTAMP:20261205T183910Z
 DTSTART:20261225T193000
 DTEND:20261226T000000
 SUMMARY:Winter Nights — מקדש טנטרי מונחה
@@ -164,7 +144,7 @@ URL:https://mim21.github.io/merhav-bari/#event-Winter-Nights-%D7%9E%D7%A7%D7%93%
 END:VEVENT
 BEGIN:VEVENT
 UID:39c54785e7c571bd9f09cd9d12e7149c@merhav-bari
-DTSTAMP:20261202T063740Z
+DTSTAMP:20261205T183910Z
 DTSTART:20261225T150000
 DTEND:20261225T160000
 SUMMARY:סער וסשה — ריטריטון DeepContact — שישבת ביער המאכל
@@ -173,8 +153,18 @@ LOCATION:יער המאכל · בית לחם הגלילית
 URL:https://mim21.github.io/merhav-bari/#event-%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%98%D7%95%D7%9F-DeepContact-%D7%A9%D7%99%D7%A9%D7%91%D7%AA-%D7%91%D7%99%D7%A2%D7%A8-%D7%94%D7%9E%D7%90%D7%9B%D7%9C-20261225-1500
 END:VEVENT
 BEGIN:VEVENT
+UID:c4b1a9762939a85a5b779200fe10ec9e@merhav-bari
+DTSTAMP:20261205T183910Z
+DTSTART:20261225T200000
+DTEND:20261225T220000
+SUMMARY:יניב גולד (אוקאס) — Soft Play Party — מסיבת חנוכריסטמס
+DESCRIPTION:בהנחיית יניב גולד (אוקאס)\nמסיבת חורף מונחית עם מוזיקה\, תנועה ומגע רך אפשרי\, בדגש על הקשבה\, גבולות ובטיחות.\nhttps://mim21.github.io/merhav-bari/#event-Soft-Play-Party-מסיבת-חנוכריסטמס-20261225-2000
+LOCATION:תל אביב
+URL:https://mim21.github.io/merhav-bari/#event-Soft-Play-Party-%D7%9E%D7%A1%D7%99%D7%91%D7%AA-%D7%97%D7%A0%D7%95%D7%9B%D7%A8%D7%99%D7%A1%D7%98%D7%9E%D7%A1-20261225-2000
+END:VEVENT
+BEGIN:VEVENT
 UID:09993641d533b0d675c3f28cc444945c@merhav-bari
-DTSTAMP:20261202T063740Z
+DTSTAMP:20261205T183910Z
 DTSTART:20270105T180000
 DTEND:20270105T213000
 SUMMARY:יניב גולד (אוקאס) — ARTS OF LOVE — מחזור ינואר
@@ -184,7 +174,7 @@ URL:https://mim21.github.io/merhav-bari/#event-ARTS-OF-LOVE-%D7%9E%D7%97%D7%96%D
 END:VEVENT
 BEGIN:VEVENT
 UID:95e9159b499887e9cfad8365067c538f@merhav-bari
-DTSTAMP:20261202T063740Z
+DTSTAMP:20261205T183910Z
 DTSTART:20270107T160000
 DTEND:20270108T160000
 SUMMARY:סער וסשה — ריטריט DeepContact — חמשוש ביער המאכל
@@ -194,7 +184,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7
 END:VEVENT
 BEGIN:VEVENT
 UID:ad45db3ca13ab17a72cd048ece8d2fc2@merhav-bari
-DTSTAMP:20261202T063740Z
+DTSTAMP:20261205T183910Z
 DTSTART:20270108T100000
 DTEND:20270108T120000
 SUMMARY:גילי ברקן — Restart — מסע חקירה טנטרי לזוגות
@@ -204,7 +194,7 @@ URL:https://mim21.github.io/merhav-bari/#event-Restart-%D7%9E%D7%A1%D7%A2-%D7%97
 END:VEVENT
 BEGIN:VEVENT
 UID:f1f8a54562b0421c12dbeaed89d1e5d8@merhav-bari
-DTSTAMP:20261202T063740Z
+DTSTAMP:20261205T183910Z
 DTSTART:20270109T183000
 DTEND:20270109T230000
 SUMMARY:Winter Nights — מקדש טנטרי מונחה
@@ -213,7 +203,7 @@ URL:https://mim21.github.io/merhav-bari/#event-Winter-Nights-%D7%9E%D7%A7%D7%93%
 END:VEVENT
 BEGIN:VEVENT
 UID:8b052197912b6635912b42c3aad9a7bb@merhav-bari
-DTSTAMP:20261202T063740Z
+DTSTAMP:20261205T183910Z
 DTSTART:20270112T180000
 DTEND:20270112T220000
 SUMMARY:גילי ברקן וחגית (מוהאנה) משאלי — ANIMA · Emotion & Body Lab — יסודות הטנטרה
@@ -223,7 +213,7 @@ URL:https://mim21.github.io/merhav-bari/#event-ANIMA-Emotion-Body-Lab-%D7%99%D7%
 END:VEVENT
 BEGIN:VEVENT
 UID:0da9141ebc306793f59630dc3e162ac3@merhav-bari
-DTSTAMP:20261202T063740Z
+DTSTAMP:20261205T183910Z
 DTSTART:20270305T120000
 DTEND:20270305T170000
 SUMMARY:גילי ברקן — Restart — ריטריט טנטרה לזוגות
